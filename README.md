@@ -75,7 +75,8 @@ int main()
 }
 
 # Output:
-<img width="1327" height="632" alt="Screenshot 2026-12-12 235636" src="https://github.com/user-attachments/assets/22436cd8-f73a-4aef-9bac-7fb6eafce100" />
+<img width="361" height="97" alt="image" src="https://github.com/user-attachments/assets/d6a36584-4ca7-4be3-96c8-acb4b3ddfae3" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -196,7 +197,10 @@ int main()
 }
 
 # Output:
-<img width="1398" height="633" alt="Screenshot 2026-12-12 235909" src="https://github.com/user-attachments/assets/afa48c53-b38b-4f28-843c-764e5d8e186b" />
+
+
+<img width="468" height="381" alt="Screenshot 2026-12-18 145151" src="https://github.com/user-attachments/assets/bd11a703-a901-4e74-865f-a32f8cbd61a0" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -262,7 +266,8 @@ int main()
 }
 
 # Output:
-<img width="1276" height="620" alt="Screenshot 2026-12-13 000017" src="https://github.com/user-attachments/assets/84ca34a2-9e58-40ed-9ede-3c94ee14e5ca" />
+<img width="352" height="115" alt="image" src="https://github.com/user-attachments/assets/1c529684-6f6d-41a2-9ad6-f6964936ebe6" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -335,7 +340,7 @@ int main()
 }
 
 # Output:
-<img width="1267" height="627" alt="Screenshot 2026-12-13 000608" src="https://github.com/user-attachments/assets/a674e966-eda2-4197-8ca8-c3f781af0ac8" />
+<img width="361" height="270" alt="image" src="https://github.com/user-attachments/assets/7644e929-4a19-4d0d-bacc-0bec5791535f" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -425,7 +430,8 @@ int main()
 }
 
 # Output:
-<img width="1592" height="605" alt="Screenshot 2026-12-13 000821" src="https://github.com/user-attachments/assets/08b211fc-f5ca-4ee8-80d1-9c39aaf62059" />
+<img width="638" height="166" alt="image" src="https://github.com/user-attachments/assets/b10aee19-2814-4bbb-adbb-b965dc968f98" />
+
 
 # Result: 
 
